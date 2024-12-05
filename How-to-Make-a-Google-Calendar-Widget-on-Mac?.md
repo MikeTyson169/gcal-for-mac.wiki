@@ -78,6 +78,8 @@ Also Read: [Sync Google Calendar With Mac](https://github.com/MikeTyson169/Sync-
 <h3>3. Calendar Widget Missing from Notification Center</h3>
 <p>Make sure you’ve added the widget correctly by clicking Edit Widgets in the Notification Center.</p>
 
+Also Read: [Best Google Calendar App For Mac](https://medium.com/@calendarformac/7-best-google-calendar-apps-for-mac-5078ee104181)
+
 <h2>Conclusion</h2>
 <p>Creating a Google Calendar widget on your Mac is a simple yet effective way to streamline your daily schedule. Whether you use the built-in Apple Calendar widget, third-party apps, or a browser-based solution, you can customise it to suit your needs.</p>
 <p>With your Google Calendar accessible at a glance, you’ll never miss an appointment, meeting, or deadline again. Start setting up your widget today and take your productivity to the next level!</p>
