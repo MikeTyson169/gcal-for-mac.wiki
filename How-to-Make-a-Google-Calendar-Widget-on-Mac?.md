@@ -11,6 +11,8 @@
     <li><strong>Sync Across Devices:</strong> Updates on your Google Calendar are reflected instantly in the widget.</li>
 </ul>
 
+Also Read: [Sync Google Calendar With Mac](https://github.com/MikeTyson169/Sync-calendar-for-mac/wiki/How-to-Sync-Google-Calendar-with-Apple-Calendar-%3F)
+
 <h2>How to Make a Google Calendar Widget on Mac?</h2>
 <h3>Step 1: Sync Google Calendar with Apple Calendar</h3>
 <p>To integrate Google Calendar into a widget on your Mac, the first step is syncing it with Apple Calendar.</p>
