@@ -83,3 +83,5 @@ Also Read: [Best Google Calendar App For Mac](https://medium.com/@calendarformac
 <h2>Conclusion</h2>
 <p>Creating a Google Calendar widget on your Mac is a simple yet effective way to streamline your daily schedule. Whether you use the built-in Apple Calendar widget, third-party apps, or a browser-based solution, you can customise it to suit your needs.</p>
 <p>With your Google Calendar accessible at a glance, you’ll never miss an appointment, meeting, or deadline again. Start setting up your widget today and take your productivity to the next level!</p>
+
+Related: [G App For Mac](https://calendarformac.com/)
