@@ -1,6 +1,6 @@
 <h1>How to Make a Google Calendar Widget on Mac?</h1>
 <p>Google Calendar is an indispensable tool for organising your day, but wouldn’t it be great to see your schedule at a glance right from your Mac desktop?</p>
-<p>By creating a [Google calendar widget](https://apps.apple.com/us/app/g-app-for-google-calendar/id6738199450), you can quickly check your events and meetings without needing to open the browser or app. This guide will show you step-by-step how to set up a Google Calendar widget on Mac for ultimate convenience.</p>
+<p>By creating a [Google calendar widget](https://apps.apple.com/us/app/g-app-for-google-calendar/id6738199450) , you can quickly check your events and meetings without needing to open the browser or app. This guide will show you step-by-step how to set up a Google Calendar widget on Mac for ultimate convenience.</p>
 
 <h2>Why Use a Google Calendar Widget on Mac?</h2>
 <p>Before diving into the setup, let’s explore the benefits of having a Google Calendar widget:</p>
